@@ -1,0 +1,71 @@
+.App{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 50px 0;
+}
+.display{
+    background-color: rgb(153, 152, 152);
+    width: 260px;
+    text-align: right;
+    padding-right: 10px;
+    height: 50px;
+    font-size: 2rem;
+    margin: 0;
+}
+.expression{
+    height: 50px;
+    width: 270px;
+    text-align: center;
+    background-color: rgb(233, 233, 233);
+    font-size: 1.5rem;
+    padding-top: 5px;
+}
+.panel{
+    background-color: rgb(46, 46, 46);
+    display: flex;
+}
+
+.numbers{
+    width: 210px;
+    height: 280px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.numbers button{
+    width: 60px;
+    height: 60px;
+    border: none;
+     margin: 2px;
+    background-color: transparent;
+    box-shadow: 3px 3px 5px black;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.185);
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+.numbers button:last-child{
+    width: 187px;
+}
+
+.operators{
+    display: flex;
+    flex-direction: column;
+}
+.operators button{
+    margin: 4px;
+    height: 50px;
+    width: 50px;
+    margin-top:1.5px;
+    font-size: 1.4rem;
+    cursor: pointer;
+    border-radius: 10px;
+    background-color: rgb(120, 120, 255);
+}
+.operators button:first-child{
+    margin-top: 2px;
+}
